@@ -1,0 +1,18 @@
+[package]
+name = "ara1831"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1831 Food Tour Route Planner - local-first, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1831"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1831"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
