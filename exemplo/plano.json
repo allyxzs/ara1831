@@ -1,0 +1,61 @@
+{
+  "start": "10:30",
+  "budget": 60,
+  "maxKcal": 1800,
+  "items": [
+    {
+      "name": "Casa do Pão de Queijo",
+      "travelMin": 6,
+      "stayMin": 20,
+      "price": 8,
+      "kcal": 320,
+      "opens": "08:00",
+      "closes": "14:00"
+    },
+    {
+      "name": "Barraca da Dona Lúcia",
+      "travelMin": 9,
+      "stayMin": 25,
+      "price": 14,
+      "kcal": 450,
+      "opens": "09:00",
+      "closes": "15:00"
+    },
+    {
+      "name": "Empório Serra Alta",
+      "travelMin": 12,
+      "stayMin": 20,
+      "price": 18,
+      "kcal": 280,
+      "opens": "10:00",
+      "closes": "18:00"
+    },
+    {
+      "name": "Doces da Vovó Rita",
+      "travelMin": 7,
+      "stayMin": 15,
+      "price": 9,
+      "kcal": 390,
+      "opens": "08:30",
+      "closes": "13:00"
+    },
+    {
+      "name": "Café Torra Clara",
+      "travelMin": 10,
+      "stayMin": 20,
+      "price": 11,
+      "kcal": 150,
+      "opens": "07:00",
+      "closes": "19:00"
+    },
+    {
+      "name": "Feira do Peixe Frito",
+      "travelMin": 14,
+      "stayMin": 30,
+      "price": 22,
+      "kcal": 620,
+      "opens": "11:00",
+      "closes": "16:00"
+    }
+  ]
+}
